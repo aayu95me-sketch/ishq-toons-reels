@@ -60,4 +60,21 @@ Mata Anjani does not appear. Shot 1, 0 to 5 seconds: action from the very first 
 Mata Anjani does not appear. Shot 1, 0 to 5 seconds: action from the very first frame, in space beside the golden sun, the shadow planet Rahu, a huge dark-blue floating head with a gold crown and a smoky trail instead of a body, meets tiny fearless Bal Hanuman, who playfully leaps at him; Rahu's eyes go wide and he flees in a trail of smoke. Hard cut. Shot 2, 5 to 9 seconds: storm clouds part and Indra, king of the gods, a majestic man in a gold crown and royal blue silk, rides forward on Airavata, a giant white elephant with golden ornaments, lightning flashing behind them. Hard cut. Shot 3, 9 to 13 seconds: low angle, Indra raises a glowing golden vajra thunderbolt high above his head, lightning gathering around it; tiny Bal Hanuman hovers in front of the sun, looking up innocently. Hard cut. Shot 4, 13 to 15 seconds: the blazing thunderbolt flies straight toward the camera and the whole frame turns to white light.
 
 ### Episode 5 Vardaan
-Mata Anjani does not appear. No blood, no wounds. Shot 1, 0 to 5 seconds: action from the very first frame, Bal Hanuman, eyes closed as if asleep, falls gently through glowing clouds like a small golden star, and two huge hands made of blue-white swirling wind, his father the wind god Vayu, catch him softly above a mountain peak. Hard cut. Shot 2, 5 to 9 seconds: the whole world is frozen without wind, a still forest with leaves and birds hanging motionless in grey air, while Vayu, a sorrowful bearded god in flowing blue and silver robes, holds the sleeping child in a dark cave. Hard cut. Shot 3, 9 to 13 seconds: golden light floods the cave, Brahma, a white-bearded god with four faces, and Indra stand with raised palms giving blessings, golden sparks flow into the child and he opens his bright amber eyes. Hard cut. Shot 4, 13 to 15 seconds: wind and colour rush back, Bal Hanuman stands on the mountain peak at sunrise, glowing gold, a small golden mace on his shoulder, tail raised, smiling proudly at the camera.
+Mata Anjani does not appear. No blood, no wounds. Shot 1, 0 to 5 seconds: action from the very first frame, Bal Hanuman, eyes closed as if asleep, falls gently through glowing clouds like a small golden star, and two huge hands made of blue-white swirling wind, his father the wind god Vayu, catch him softly above a mountain peak. Hard cut. Shot 2, 5 to 9 seconds: the whole world is frozen without wind, a still forest with leaves and birds hanging motionless in grey air, while Vayu, a sorrowful giant translucent figure of blue-white wind with a short beard of mist, holds the sleeping child in a dark cave. Hard cut. Shot 3, 9 to 13 seconds: golden light floods the cave, Brahma, a white-bearded god with four faces, and Indra stand with raised palms giving blessings, golden sparks flow into the child and he opens his bright amber eyes. Hard cut. Shot 4, 13 to 15 seconds: wind and colour rush back, Bal Hanuman stands on the mountain peak at sunrise, glowing gold, a small golden mace on his shoulder, tail raised, smiling proudly at the camera.
+
+## Episodes 2-5 log (30 Dec 2026): one Omni render each, 60 credits each, 15 s, untrimmed. Same Flow project.
+- Ep2 f993ef87: good. Weak: rocky bits fly out of the cloud at ~2 s; Pawan Dev looks soft/young, no beard.
+- Ep3 179467f1: good. Weak: faint moon-like marks on the sun.
+- Ep4 286034d8: strongest one, no flaw seen in stills.
+- Ep5 4b9cce08: good. Pawan Dev has a beard here, so he does not match ep2.
+- Checked by still frames only; sound not heard.
+
+## Captions (paste one per reel)
+2: Suraj ko phal samajh kar Bal Hanuman ud chale, aur Pawan Dev saath saath 🙏 Part 3 mein: kya Suraj tak pahunch paaye? Comment: Jai Bajrangbali 🚩
+3: Suraj Dev ne nanhe Hanuman ko pyaar se dekha ☀️ Par ye kaali chhaya kiski hai? Part 4 mein dekhiye. Comment: Jai Shri Ram 🚩
+4: Rahu bhaga, aur aa gaye Indra Dev Airavat par ⚡ Vajra chal gaya... aage kya hua? Part 5 kal. Comment: Jai Bajrangbali 🚩
+5: Pawan Dev ruke to saari duniya ruk gayi. Phir mile vardaan, aur bane Mahabali Hanuman 🙏 Maa Anjani ke laal ko comment mein pranaam kijiye 🚩
+All: Katha: Valmiki Ramayana, Uttara Kanda. AI se banaya gaya video. #hanuman #bajrangbali #jaishriram #salasarbalaji #bhakti
+
+## Posting
+Song comes from the Instagram phone app's Music tool; web tools can't add it. App route: Create > Reel > video > Music > Next > caption > More options > Schedule this reel. Turn on the AI label.
