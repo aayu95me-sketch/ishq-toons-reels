@@ -38,3 +38,9 @@ Katha: Valmiki Ramayana, Uttara Kanda 35. AI se banaya gaya video.
 
 ## Gates
 scripts/seams.sh: cuts only near 5/9/13 s. Contact sheet: same face, one tail, five fingers, crown and dhoti unchanged, no lettering. Owner sees it, then typed OK, then scheduled with the AI label on.
+
+## Episode 1 log (30 Dec 2026)
+- Flow project f1af76cf (owner's own account): character image = 1st tile (praying Bal Hanuman + Anjani). "Add to prompt" as reference on EVERY episode.
+- One Omni render, 60 credits. Trimmed first ~1.7 s in Flow's editor (nothing moved); now 13.3 s, saved.
+- Good: crown, dhoti, tail, face consistent; leap lands on last frame. Weak: sun has moon-like craters; small gappy teeth in shot 2; Anjani came out human, not vanara.
+- Next prompts: "smooth glowing molten-gold sun, no craters, not a moon"; "closed-mouth smile"; start the main action at 0 seconds.
